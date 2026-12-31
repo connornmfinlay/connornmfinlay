@@ -1,25 +1,30 @@
-# Hi, I'm Connor 👋
+# Connor Finlay
 
-Infrastructure & DevOps engineer. I automate fleets of Linux servers, GPU nodes and security tooling, and build apps in between.
+Infrastructure and DevOps engineer. I automate Linux servers, GPU nodes and security tooling, and build apps in between.
 
-**Portfolio with live demos:** https://connornmfinlay.github.io
+**[Portfolio with live demos](https://connornmfinlay.github.io/)** · **[CV](https://connornmfinlay.github.io/cv/)** · **[LinkedIn](https://www.linkedin.com/in/connor-noam-matosevich-finlay-40669121b/)**
 
-## 🔧 What I work on
+## Projects
 
-- **Automation:** Ansible (role design, multi-inventory fleets, CI-driven rollouts), Terraform, Packer, cloud-init
-- **Compute & orchestration:** Kubernetes (GPU workloads, device plugins, scheduling), OpenStack, LXD, Podman, bare-metal provisioning with MAAS
-- **GPU infrastructure:** NVIDIA GPU node health checks, monitoring and lifecycle management
-- **Security & monitoring:** Wazuh SIEM (clustered deployments, SCA policies), CheckMK, Grafana, OWASP ZAP, pentest labs
-- **Apps:** Expo / React Native and TypeScript, with Supabase, SQLite and Cloudflare Workers
+Every project here is tested by GitHub Actions. The badges show the latest result.
 
-## 🛠️ Core stack
+| Project | What it does | Pipeline |
+|---|---|---|
+| **[agentwatch](https://github.com/connornmfinlay/agentwatch)** ([demo](https://connornmfinlay.github.io/projects/#agentwatch)) | Monitors AI coding agents and blocks dangerous commands. Tested against real monitoring servers. | [![CI](https://github.com/connornmfinlay/agentwatch/actions/workflows/ci.yml/badge.svg)](https://github.com/connornmfinlay/agentwatch/actions/workflows/ci.yml) |
+| **[cv](https://github.com/connornmfinlay/cv)** ([page](https://connornmfinlay.github.io/cv/)) | My CV as code: checked on every pull request, deployed on merge. | [![CV](https://github.com/connornmfinlay/cv/actions/workflows/cv.yml/badge.svg)](https://github.com/connornmfinlay/cv/actions/workflows/cv.yml) |
+| **[Portfolio](https://github.com/connornmfinlay/connornmfinlay.github.io)** ([site](https://connornmfinlay.github.io/)) | Builds live demos from my other repos and redeploys nightly. | [![Deploy](https://github.com/connornmfinlay/connornmfinlay.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/connornmfinlay/connornmfinlay.github.io/actions/workflows/deploy.yml) |
+| **[zap-testing-env](https://github.com/connornmfinlay/zap-testing-env)** | Web security lab in one command. CI starts it and checks all seven sites. | [![CI](https://github.com/connornmfinlay/zap-testing-env/actions/workflows/ci.yml/badge.svg)](https://github.com/connornmfinlay/zap-testing-env/actions/workflows/ci.yml) |
+| **[htb-alt](https://github.com/connornmfinlay/htb-alt)** | Self-hosted pentest range with a progress tracker. | [![CI](https://github.com/connornmfinlay/htb-alt/actions/workflows/ci.yml/badge.svg)](https://github.com/connornmfinlay/htb-alt/actions/workflows/ci.yml) |
+| **[rpi-cluster](https://github.com/connornmfinlay/rpi-cluster)** | Ansible playbooks for a Raspberry Pi cluster. | [![CI](https://github.com/connornmfinlay/rpi-cluster/actions/workflows/ci.yml/badge.svg)](https://github.com/connornmfinlay/rpi-cluster/actions/workflows/ci.yml) |
 
-`Ansible` · `Terraform` · `Kubernetes` · `OpenStack` · `Linux` · `Python` · `Bash` · `Go` · `Wazuh` · `CheckMK` · `Grafana` · `MAAS` · `TypeScript`
+**Apps** (Expo, TypeScript): [daily-keruv](https://github.com/connornmfinlay/daily-keruv) · [moving-to-israel](https://github.com/connornmfinlay/moving-to-israel) · [war-tracker](https://github.com/connornmfinlay/war-tracker)
 
-## 🎓 Education
+## What I work with
 
-BEng (Hons) Cyber Security & Forensics, Edinburgh Napier University (2026). Dissertation: red-teaming LLMs with garak and scoring the results across controlled experiments.
+- **CI/CD:** GitHub Actions, CodeQL, Dependabot, GitHub Pages, Rundeck
+- **Automation:** Ansible, Terraform, Packer, cloud-init, MAAS
+- **Platforms:** Linux, Kubernetes, OpenStack, LXD, Docker, Podman, GPU nodes
+- **Monitoring and security:** Wazuh, Prometheus, Grafana, CheckMK, OWASP ZAP
+- **Languages:** Python, Bash, Go, TypeScript
 
-## 📫 Get in touch
-
-See the portfolio above, or check out my pinned repositories below.
+Certified Kubernetes Administrator (CKA). BEng (Hons) Cyber Security, First Class.
